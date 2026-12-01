@@ -1,5 +1,5 @@
 # SAPRA
-code for SAPRA is comming soon.
+code for SAPRA is coming soon.
 ## Dataset Download
 
 The dataset can be downloaded from Baidu Netdisk:
